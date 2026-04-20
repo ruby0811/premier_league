@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+epl-hub/node_modules/
+
+# next.js
+.next/
+epl-hub/.next/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# vercel
+.vercel/
+epl-hub/.vercel/
+
+# typescript
+*.tsbuildinfo
+epl-hub/next-env.d.ts
